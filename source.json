@@ -15,6 +15,15 @@
       "tintColor": "E6E7EA",
       "versions": [
         {
+          "version": "0.1.84",
+          "buildVersion": "84",
+          "date": "2026-11-17T22:33:52Z",
+          "localizedDescription": "Build 84 (ios-build-84)",
+          "downloadURL": "https://github.com/elabx-org/agent-os-build/releases/download/ios-build-84/AgentOS.ipa",
+          "size": 308877,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.1.78",
           "buildVersion": "78",
           "date": "2026-10-31T10:54:35Z",
@@ -49,22 +58,13 @@
           "downloadURL": "https://github.com/elabx-org/agent-os-build/releases/download/ios-build-72/AgentOS.ipa",
           "size": 305274,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.70",
-          "buildVersion": "70",
-          "date": "2026-10-29T23:14:13Z",
-          "localizedDescription": "Build 70 (ios-build-70)",
-          "downloadURL": "https://github.com/elabx-org/agent-os-build/releases/download/ios-build-70/AgentOS.ipa",
-          "size": 305275,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "0.1.78",
-      "versionDate": "2026-10-31T10:54:35Z",
-      "versionDescription": "Build 78 (ios-build-78)",
-      "downloadURL": "https://github.com/elabx-org/agent-os-build/releases/download/ios-build-78/AgentOS.ipa",
-      "size": 307645,
+      "version": "0.1.84",
+      "versionDate": "2026-11-17T22:33:52Z",
+      "versionDescription": "Build 84 (ios-build-84)",
+      "downloadURL": "https://github.com/elabx-org/agent-os-build/releases/download/ios-build-84/AgentOS.ipa",
+      "size": 308877,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}

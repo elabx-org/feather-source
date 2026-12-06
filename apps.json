@@ -14,5 +14,47 @@
     "iconURL": "https://raw.githubusercontent.com/elabx-org/agent-os/main/ios/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
     "tintColor": "E6E7EA",
     "minOSVersion": "26.0"
+  },
+  {
+    "repo": "elabx-org/test-engine-ios",
+    "tagPrefix": "v",
+    "asset": "TestEngine.ipa",
+    "name": "Test Engine",
+    "bundleIdentifier": "org.elabx.testengine",
+    "developerName": "elabx",
+    "subtitle": "Study and sit practice exams",
+    "localizedDescription": "Native client for a self-hosted test-engine server: study mode with instant feedback, timed exam mode, revision marks synced across devices, and layouts for iPhone Duo closed and open. Sign in through the server's own Authelia portal.",
+    "iconURL": "https://raw.githubusercontent.com/elabx-org/test-engine-ios/main/icon.png",
+    "tintColor": "E8601F",
+    "category": "education",
+    "minOSVersion": "26.0"
+  },
+  {
+    "repo": "elabx-org/grocassist-ios",
+    "tagPrefix": "v",
+    "asset": "Grocassist.ipa",
+    "name": "Grocassist",
+    "bundleIdentifier": "org.elabx.grocassist",
+    "developerName": "elabx",
+    "subtitle": "Recipes, the week's plan and the shop",
+    "localizedDescription": "Native app for a self-hosted Grocassist server: scan recipe cards (checked on the phone before anything is sent), plan the week, and see the weekend's delivery slots. Asks for your server's address on first launch; nothing is built in.",
+    "iconURL": "https://raw.githubusercontent.com/elabx-org/grocassist-ios/main/icon.png",
+    "tintColor": "1E5B40",
+    "category": "lifestyle",
+    "minOSVersion": "26.0"
+  },
+  {
+    "repo": "elabx-org/fusionha-ios",
+    "tagPrefix": "build-",
+    "asset": "Fusionha.ipa",
+    "name": "fusionha",
+    "bundleIdentifier": "org.elabx.fusionha",
+    "developerName": "elabx",
+    "subtitle": "Your fusionha media server, native",
+    "localizedDescription": "Native SwiftUI client for a self-hosted fusionha server (Sonarr and Radarr in one): library, item detail, the download queue, a two-week calendar, Wanted counts, a Downloads widget and Live Activity. Asks for your server's address on first launch.",
+    "iconURL": "https://raw.githubusercontent.com/elabx-org/fusionha-ios/main/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "tintColor": "4F8BFF",
+    "category": "entertainment",
+    "minOSVersion": "26.0"
   }
 ]

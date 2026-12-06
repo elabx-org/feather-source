@@ -69,6 +69,204 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Test Engine",
+      "bundleIdentifier": "org.elabx.testengine",
+      "developerName": "elabx",
+      "subtitle": "Study and sit practice exams",
+      "localizedDescription": "Native client for a self-hosted test-engine server: study mode with instant feedback, timed exam mode, revision marks synced across devices, and layouts for iPhone Duo closed and open. Sign in through the server's own Authelia portal.",
+      "iconURL": "https://raw.githubusercontent.com/elabx-org/test-engine-ios/main/icon.png",
+      "tintColor": "E8601F",
+      "category": "education",
+      "versions": [
+        {
+          "version": "1.0.16",
+          "buildVersion": "65",
+          "date": "2026-12-06T02:13:05Z",
+          "localizedDescription": "Still tricky: marked questions you get wrong again are collected into their own short study, until you get them right twice in a row.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.16/TestEngine.ipa",
+          "size": 2228541,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.15",
+          "buildVersion": "62",
+          "date": "2026-12-06T00:07:14Z",
+          "localizedDescription": "Revise by scenario: each exam's rules by scenario, and a short version of every question (problem, key, trap and why) in Revise, Study and results. The repeated scenario paragraph folds into the scenario card.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.15/TestEngine.ipa",
+          "size": 2223667,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.14",
+          "buildVersion": "59",
+          "date": "2026-12-04T12:44:08Z",
+          "localizedDescription": "Marked study: continue where you left off, or start over. Answers in the marked study now show right or wrong in the grid.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.14/TestEngine.ipa",
+          "size": 2150578,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.13",
+          "buildVersion": "55",
+          "date": "2026-12-03T23:31:02Z",
+          "localizedDescription": "Study the marked questions: a Study button beside the quiz, and each marked question keeps its own number (Q26 \u00b7 Practice \u00b7 3 of 41).",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.13/TestEngine.ipa",
+          "size": 2129611,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.12",
+          "buildVersion": "52",
+          "date": "2026-12-03T17:43:19Z",
+          "localizedDescription": "Steadier question pager: resuming a study run on the unfolded iPhone Duo no longer risks the pager getting stuck after a relayout, and the fold or a rotation keeps your question.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.12/TestEngine.ipa",
+          "size": 2120452,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.16",
+      "versionDate": "2026-12-06T02:13:05Z",
+      "versionDescription": "Still tricky: marked questions you get wrong again are collected into their own short study, until you get them right twice in a row.",
+      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.16/TestEngine.ipa",
+      "size": 2228541,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Grocassist",
+      "bundleIdentifier": "org.elabx.grocassist",
+      "developerName": "elabx",
+      "subtitle": "Recipes, the week's plan and the shop",
+      "localizedDescription": "Native app for a self-hosted Grocassist server: scan recipe cards (checked on the phone before anything is sent), plan the week, and see the weekend's delivery slots. Asks for your server's address on first launch; nothing is built in.",
+      "iconURL": "https://raw.githubusercontent.com/elabx-org/grocassist-ios/main/icon.png",
+      "tintColor": "1E5B40",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0.13",
+          "buildVersion": "13",
+          "date": "2026-12-03T17:58:26Z",
+          "localizedDescription": "Build 13 (v1.0.13)",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.13/Grocassist.ipa",
+          "size": 1406854,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.12",
+          "buildVersion": "12",
+          "date": "2026-12-03T16:54:42Z",
+          "localizedDescription": "Build 12 (v1.0.12)",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.12/Grocassist.ipa",
+          "size": 1365465,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-01T00:34:28Z",
+          "localizedDescription": "Build 11 (v1.0.11)",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.11/Grocassist.ipa",
+          "size": 1349181,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.10",
+          "buildVersion": "10",
+          "date": "2026-11-30T21:05:14Z",
+          "localizedDescription": "Why this? on every order line: what each dinner needs, why that product was picked (bought before, matched by the app, swapped by the assistant), what the assistant decided, what's at home, other products we link to it, and what went in the basket.",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.10/Grocassist.ipa",
+          "size": 1298604,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.9",
+          "buildVersion": "9",
+          "date": "2026-11-30T20:52:56Z",
+          "localizedDescription": "Product photos on the order page and on the week's shopping list. On narrow screens the order line's status now sits under the name, so names aren't cut off.",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.9/Grocassist.ipa",
+          "size": 1240706,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.13",
+      "versionDate": "2026-12-03T17:58:26Z",
+      "versionDescription": "Build 13 (v1.0.13)",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.13/Grocassist.ipa",
+      "size": 1406854,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "fusionha",
+      "bundleIdentifier": "org.elabx.fusionha",
+      "developerName": "elabx",
+      "subtitle": "Your fusionha media server, native",
+      "localizedDescription": "Native SwiftUI client for a self-hosted fusionha server (Sonarr and Radarr in one): library, item detail, the download queue, a two-week calendar, Wanted counts, a Downloads widget and Live Activity. Asks for your server's address on first launch.",
+      "iconURL": "https://raw.githubusercontent.com/elabx-org/fusionha-ios/main/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "4F8BFF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.1251",
+          "buildVersion": "1251",
+          "date": "2026-12-03T11:43:05Z",
+          "localizedDescription": "Build 1251 (build-1251)",
+          "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1251/Fusionha.ipa",
+          "size": 46195237,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0.1250",
+          "buildVersion": "1250",
+          "date": "2026-11-19T17:48:01Z",
+          "localizedDescription": "Build 1250 (build-1250)",
+          "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1250/Fusionha.ipa",
+          "size": 46193832,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0.1249",
+          "buildVersion": "1249",
+          "date": "2026-11-18T22:56:09Z",
+          "localizedDescription": "Build 1249 (build-1249)",
+          "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1249/Fusionha.ipa",
+          "size": 46158584,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0.1248",
+          "buildVersion": "1248",
+          "date": "2026-11-18T22:15:28Z",
+          "localizedDescription": "Build 1248 (build-1248)",
+          "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1248/Fusionha.ipa",
+          "size": 46149847,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0.1247",
+          "buildVersion": "1247",
+          "date": "2026-11-18T21:39:17Z",
+          "localizedDescription": "Build 1247 (build-1247)",
+          "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1247/Fusionha.ipa",
+          "size": 46148584,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.0.1251",
+      "versionDate": "2026-12-03T11:43:05Z",
+      "versionDescription": "Build 1251 (build-1251)",
+      "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1251/Fusionha.ipa",
+      "size": 46195237,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []

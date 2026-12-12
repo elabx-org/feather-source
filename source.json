@@ -81,6 +81,24 @@
       "category": "education",
       "versions": [
         {
+          "version": "1.0.18",
+          "buildVersion": "73",
+          "date": "2026-12-12T01:10:28Z",
+          "localizedDescription": "Study button on a test now lets you pick All, Marked or Not marked before you start. Session settings: the question choice has a heading and the counts no longer get cut off.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.18/TestEngine.ipa",
+          "size": 2288429,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.17",
+          "buildVersion": "72",
+          "date": "2026-12-12T00:54:28Z",
+          "localizedDescription": "Revise by test objective: your score report's objectives, weakest first, with your progress since. New All / Marked / Not marked choice when you study, quiz or revise.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.17/TestEngine.ipa",
+          "size": 2283767,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.16",
           "buildVersion": "65",
           "date": "2026-12-06T02:13:05Z",
@@ -106,31 +124,13 @@
           "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.14/TestEngine.ipa",
           "size": 2150578,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.13",
-          "buildVersion": "55",
-          "date": "2026-12-03T23:31:02Z",
-          "localizedDescription": "Study the marked questions: a Study button beside the quiz, and each marked question keeps its own number (Q26 \u00b7 Practice \u00b7 3 of 41).",
-          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.13/TestEngine.ipa",
-          "size": 2129611,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.12",
-          "buildVersion": "52",
-          "date": "2026-12-03T17:43:19Z",
-          "localizedDescription": "Steadier question pager: resuming a study run on the unfolded iPhone Duo no longer risks the pager getting stuck after a relayout, and the fold or a rotation keeps your question.",
-          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.12/TestEngine.ipa",
-          "size": 2120452,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.16",
-      "versionDate": "2026-12-06T02:13:05Z",
-      "versionDescription": "Still tricky: marked questions you get wrong again are collected into their own short study, until you get them right twice in a row.",
-      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.16/TestEngine.ipa",
-      "size": 2228541,
+      "version": "1.0.18",
+      "versionDate": "2026-12-12T01:10:28Z",
+      "versionDescription": "Study button on a test now lets you pick All, Marked or Not marked before you start. Session settings: the question choice has a heading and the counts no longer get cut off.",
+      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.18/TestEngine.ipa",
+      "size": 2288429,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}

@@ -213,6 +213,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.0.1256",
+          "buildVersion": "1256",
+          "date": "2026-12-29T00:50:48Z",
+          "localizedDescription": "Build 1256 (build-1256)",
+          "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1256/Fusionha.ipa",
+          "size": 46249129,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.0.1255",
           "buildVersion": "1255",
           "date": "2026-12-18T00:22:08Z",
@@ -247,22 +256,13 @@
           "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1252/Fusionha.ipa",
           "size": 46192056,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.0.1251",
-          "buildVersion": "1251",
-          "date": "2026-12-03T11:43:05Z",
-          "localizedDescription": "Build 1251 (build-1251)",
-          "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1251/Fusionha.ipa",
-          "size": 46195237,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "2.0.1255",
-      "versionDate": "2026-12-18T00:22:08Z",
-      "versionDescription": "Build 1255 (build-1255)",
-      "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1255/Fusionha.ipa",
-      "size": 46254911,
+      "version": "2.0.1256",
+      "versionDate": "2026-12-29T00:50:48Z",
+      "versionDescription": "Build 1256 (build-1256)",
+      "downloadURL": "https://github.com/elabx-org/fusionha-ios/releases/download/build-1256/Fusionha.ipa",
+      "size": 46249129,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
